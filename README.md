@@ -6,7 +6,7 @@ Landing page tự đánh giá **mức độ trưởng thành vận hành logisti
 
 Mở link GitHub Pages (điền sau khi bật Pages):
 
-> **https://<user>.github.io/smartlog-selfcheck-landing/**
+> **https://chanhtran-cmd.github.io/smartlog-selfcheck-landing/**
 
 Hoặc tải `index.html` về mở bằng trình duyệt (file self-contained, chạy được offline phần giao diện).
 
